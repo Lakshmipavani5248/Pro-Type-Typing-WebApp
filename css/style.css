@@ -1,0 +1,101 @@
+/* ===== Base ===== */
+
+body {
+  background: #f2f4f7;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+.auth-bg {
+  background: linear-gradient(135deg, #4f46e5, #9333ea);
+}
+
+.auth-card {
+  width: 360px;
+  border-radius: 12px;
+}
+
+/* ===== Typing Area ===== */
+
+.typing-box {
+  background: #ffffff;
+  border-radius: 10px;
+  min-height: 180px;
+  padding: 20px;
+  overflow: hidden;
+  position: relative;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+/* Character States */
+
+.char { color: #9ca3af; }
+.correct { color: #111827; }
+.wrong { color: #ef4444; }
+.active { text-decoration: underline; }
+
+/* Normal & Scroll Layout Control */
+
+.normal-line {
+  white-space: pre-wrap;
+}
+
+.scroll-line {
+  position: absolute;
+  white-space: nowrap;
+  font-size: 1.2rem;
+  left: 100%;
+}
+
+/* ===== Horizontal Scroll Mode ===== */
+
+.scroll-active {
+  animation-name: scrollLeft;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
+
+@keyframes scrollLeft {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-55%); }
+}
+
+
+/* ===== Input ===== */
+
+#inputBox {
+  resize: none;
+  font-size: 1rem;
+}
+
+/* ===== Dark Theme ===== */
+
+body.dark {
+  background: #0f172a;
+  color: #e5e7eb;
+}
+
+body.dark .bg-white {
+  background: #1e293b !important;
+}
+
+body.dark .typing-box {
+  background: #1e293b;
+  color: #e5e7eb;
+}
+
+body.dark .char { color: #6b7280; }
+body.dark .correct { color: #f9fafb; }
+
+/* ===== Buttons ===== */
+
+button {
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+}
+.correct { color: #ffffff !important; }
+.wrong { color: #ff4d4d !important; }
+.active { text-decoration: underline !important; }
